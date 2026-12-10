@@ -1,0 +1,16 @@
+{
+  "name": "job-search",
+  "version": "0.1.0",
+  "description": "Job-search workflow: one hub skill that routes to application answers, tailored resume bullets, cover letters, interview prep, mock interviews, interview debriefs and English speaking reviews, all sharing one dossier per application. No personal data inside: first use asks for your resume and story bank.",
+  "author": {
+    "name": "Jiali Nong",
+    "url": "https://github.com/JialiNong"
+  },
+  "repository": "https://github.com/JialiNong/job-search-skills",
+  "keywords": [
+    "job-search",
+    "interview",
+    "obsidian",
+    "skills"
+  ]
+}

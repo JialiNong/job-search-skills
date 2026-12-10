@@ -1,0 +1,14 @@
+/* Styles the callouts used by english-speaking-review notes (cssclasses: [speaking-review]).
+   Copy to <vault>/.obsidian/snippets/ and enable it in Settings → Appearance → CSS snippets. */
+.speaking-review { --file-line-width: 48rem; }
+.speaking-review mark { background: color-mix(in srgb, var(--color-green) 22%, transparent); color: inherit; border-radius: 3px; padding: 0 0.15em; }
+.speaking-review del { text-decoration: underline wavy var(--color-red); text-decoration-thickness: 1px; }
+.speaking-review .callout[data-callout="sr-summary"] { --callout-color: var(--color-blue-rgb); --callout-icon: lucide-message-circle; }
+.speaking-review .callout[data-callout="sr-grammar"] { --callout-color: var(--color-red-rgb); --callout-icon: lucide-spell-check; }
+.speaking-review .callout[data-callout="sr-word"] { --callout-color: var(--color-orange-rgb); --callout-icon: lucide-type; }
+.speaking-review .callout[data-callout="sr-structure"] { --callout-color: var(--color-purple-rgb); --callout-icon: lucide-list-tree; }
+.speaking-review .callout[data-callout="sr-compare"] { --callout-color: var(--color-cyan-rgb); --callout-icon: lucide-arrow-right-left; }
+.speaking-review .callout[data-callout="sr-mine"] { --callout-color: var(--color-base-50-rgb, 128,128,128); --callout-icon: lucide-mic; }
+.speaking-review .callout[data-callout="sr-better"] { --callout-color: var(--color-green-rgb); --callout-icon: lucide-sparkles; }
+.speaking-review .callout[data-callout="sr-chunks"] { --callout-color: var(--color-green-rgb); --callout-icon: lucide-puzzle; }
+.speaking-review .callout[data-callout="sr-retell"] { --callout-color: var(--color-yellow-rgb); --callout-icon: lucide-repeat; }

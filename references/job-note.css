@@ -1,0 +1,27 @@
+/* Job-search notes: enable in Obsidian → Settings → Appearance → CSS snippets.
+   Applies only to notes with `cssclasses: [job-note]` (dossiers, shared files, new skill notes). */
+.job-note {
+  --file-line-width: 46rem;
+}
+.job-note .inline-title,
+.job-note h1 { font-size: 1.6em; letter-spacing: -0.01em; }
+.job-note h2 {
+  margin-top: 2.2em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid var(--background-modifier-border);
+  font-size: 1.2em;
+}
+.job-note h3 { font-size: 1.02em; color: var(--text-accent); }
+.job-note h4 { font-size: 0.95em; color: var(--text-muted); }
+/* tighter lists, easier to scan */
+.job-note li { margin-block: 0.15em; }
+/* ==highlight== = phrase to say, ~~strike~~ = what not to say */
+.job-note mark { background: color-mix(in srgb, var(--color-green) 22%, transparent); color: inherit; padding: 0 0.15em; border-radius: 3px; }
+.job-note del { text-decoration: underline wavy var(--color-red); text-decoration-thickness: 1px; }
+/* callouts a bit calmer */
+.job-note .callout { border-radius: 8px; padding: 0.6em 0.9em; }
+/* frontmatter collapsed look */
+.job-note .metadata-container { font-size: 0.85em; opacity: 0.85; }
+/* tables */
+.job-note table { font-size: 0.9em; }
+.job-note th { background: var(--background-secondary); }

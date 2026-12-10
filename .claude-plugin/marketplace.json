@@ -1,0 +1,14 @@
+{
+  "name": "job-search-skills",
+  "description": "Job-search workflow plugin: application answers, resume tailoring, cover letters, interview prep, mock interviews and debriefs.",
+  "owner": {
+    "name": "Jiali Nong"
+  },
+  "plugins": [
+    {
+      "name": "job-search",
+      "source": "./",
+      "description": "Job-search hub + 7 skills sharing one dossier per application."
+    }
+  ]
+}
